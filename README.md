@@ -1,3 +1,7 @@
+**We have a [project page](https://mickey1356.github.io/gwj)!** Sign up for our mailing list to stay updated on how you can create and order your own set of Generative Whimsy Jigsaws in the future! 
+
+---
+
 # Generative Whimsy Jigsaws
 
 Generate jigsaw puzzles whose overall shape and individual pieces each look like a text prompt. Stage 1 optimizes the puzzle. Stage 2 turns it into printable geometry.
